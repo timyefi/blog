@@ -6,6 +6,14 @@
 
 ## 理念与方法论
 
+### [暴露度不能只看行业标签](https://timyefi.github.io/posts/exposure-beyond-sector-labels.html)
+
+*2026-09-28*
+
+同一个 CLO 贷款池的 AI 暴露，行业标签读出两成、逐笔核对剩一成、按价格分档只有三个点；三个数差在怎么算的，所以两套算法要并排跑、差额本身才是读数。
+
+[阅读全文](https://timyefi.github.io/posts/exposure-beyond-sector-labels.html) · [Markdown 原文](posts/exposure-beyond-sector-labels.md)
+
 ### [先问抵押品，再问借款人](https://timyefi.github.io/posts/collateral-before-borrower.html)
 
 *2026-09-26*

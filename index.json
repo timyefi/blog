@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "slug": "exposure-beyond-sector-labels",
+      "title": "暴露度不能只看行业标签",
+      "column": "理念与方法论",
+      "date": "2026-09-28",
+      "summary": "同一个 CLO 贷款池的 AI 暴露，行业标签读出两成、逐笔核对剩一成、按价格分档只有三个点；三个数差在怎么算的，所以两套算法要并排跑、差额本身才是读数。",
+      "tags": [
+        "AI",
+        "信用研究",
+        "风险敞口",
+        "研究方法"
+      ],
+      "file": "posts/exposure-beyond-sector-labels.md"
+    },
+    {
       "slug": "collateral-before-borrower",
       "title": "先问抵押品，再问借款人",
       "column": "理念与方法论",
