@@ -6,6 +6,14 @@
 
 ## 理念与方法论
 
+### [先问抵押品，再问借款人](https://timyefi.github.io/posts/collateral-before-borrower.html)
+
+*2026-09-26*
+
+从一家海外机构周度札记里那组加速卡二手价格出发，把 AI 基建的脆弱性判据从借款人挪到抵押品；二手价有三种口径、本地又没有时间序列，所以只能给形状不给幅度，最后落成一条可机械跟踪的记录与两个可观察的信号。
+
+[阅读全文](https://timyefi.github.io/posts/collateral-before-borrower.html) · [Markdown 原文](posts/collateral-before-borrower.md)
+
 ### [金融 Agent 的验收标准要写进设计文档](https://timyefi.github.io/posts/agent-acceptance-in-design.html)
 
 *2026-09-24*
