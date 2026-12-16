@@ -4,7 +4,7 @@
 
 在线阅读（按栏目与时间归档）：<https://timyefi.github.io/>
 
-公众号：[AI 投研家园](https://timyefi.github.io/wechat.html)（AI 投研方法论与实践记录；微信搜索「AI 投研家园」关注）
+AI 投研家园：[网站](https://ai.researches.cn)（对话式投研 Agent：查数据、找 Skill、建 Skill）· [公众号](https://timyefi.github.io/wechat.html)（AI 投研方法论与实践记录；微信搜索「AI 投研家园」关注）
 
 ## 理念与方法论
 
