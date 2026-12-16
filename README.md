@@ -4,6 +4,8 @@
 
 在线阅读（按栏目与时间归档）：<https://timyefi.github.io/>
 
+公众号：[AI 投研家园](https://timyefi.github.io/wechat.html)（AI 投研方法论与实践记录；微信搜索「AI 投研家园」关注）
+
 ## 理念与方法论
 
 ### [暴露度不能只看行业标签](https://timyefi.github.io/posts/exposure-beyond-sector-labels.html)
